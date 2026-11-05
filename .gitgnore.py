@@ -434,4 +434,5 @@ FodyWeavers.xsd
 ### VisualStudio Patch ###
 # Additional files built by Visual Studio
 
-# End of https://www.toptal.com/developers/gitignore/api/visualstudio,c++ד
+# End of https://www.toptal.com/developers/gitignore/api/visualstudio,c
+.vs/

@@ -1,0 +1,7 @@
+﻿  main.cpp
+  Stack.cpp
+  Utils.cpp
+  Generating Code...
+C:\Users\admin\Netta_ex1\DataStructures\main.cpp(327,11): warning C4305: 'return': truncation from 'int' to 'bool'
+C:\Users\admin\Netta_ex1\DataStructures\main.cpp(336,10): warning C4305: 'return': truncation from 'int' to 'bool'
+C:\Users\admin\Netta_ex1\DataStructures\main.cpp(374,1): error C4700: uninitialized local variable 'result' used
